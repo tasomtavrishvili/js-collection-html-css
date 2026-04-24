@@ -85,7 +85,7 @@ clothes.forEach((item) => {
         </div>
         <div class="wrapper">
           <span class="price">$${item.price}</span>
-          <button class="add_btn">add to cart</button>
+          <button class="add_btn" name='${item.id}'>add to cart</button>
         </div>
       </div>`;
 });
@@ -95,5 +95,10 @@ cartButton.addEventListener("click", () => {
 });
 
 productsHtml.addEventListener("click", (e) => {
-  if (e.target.classList === "add_btn");
+  if (e.target.getAttribute("class") === "add_btn");
+  {
+    const ID = e.target.getAttribute("name");
+
+    console.log(ID);
+  }
 });
